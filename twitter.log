@@ -1,0 +1,13 @@
+2026-02-20 18:05:11,832 - ERROR - Twitter error: 402 Payment Required
+Your enrolled account [2024818392251981824] does not have any credits to fulfill this request.
+2026-02-20 18:05:11,833 - ERROR - Error (attempt 1): 402 Payment Required
+Your enrolled account [2024818392251981824] does not have any credits to fulfill this request.
+2026-02-20 18:05:25,973 - ERROR - Twitter error: 402 Payment Required
+Your enrolled account [2024818392251981824] does not have any credits to fulfill this request.
+2026-02-20 18:05:25,976 - ERROR - Error (attempt 2): 402 Payment Required
+Your enrolled account [2024818392251981824] does not have any credits to fulfill this request.
+2026-02-20 18:05:41,432 - ERROR - Twitter error: 402 Payment Required
+Your enrolled account [2024818392251981824] does not have any credits to fulfill this request.
+2026-02-20 18:05:41,434 - ERROR - Error (attempt 3): 402 Payment Required
+Your enrolled account [2024818392251981824] does not have any credits to fulfill this request.
+2026-02-20 18:05:41,435 - ERROR - Failed after 3 attempts
